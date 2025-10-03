@@ -13,6 +13,7 @@
   "author": "Mehatha Banu Shaik",
   "license": "ISC",
   "dependencies": {
+    "cookie-parser": "^1.4.7",
     "express": "^5.1.0",
     "express-ejs-layouts": "^2.5.1",
     "mongoose": "^8.18.2"
